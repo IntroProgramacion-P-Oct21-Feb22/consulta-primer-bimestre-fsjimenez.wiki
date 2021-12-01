@@ -1,0 +1,2 @@
+El objetivo de esta wiki es realizar una investigación sobre el lenguaje de programación Python, que ha ganado protagonismo en los últimos años y cada vez es más usado por desarrolladores y empresas.
+Se detallará el concepto, ventajas y desventajas, empresas que lo usan, el proceso de instalación y algunos ejemplos dentro de este lenguaje.
