@@ -38,6 +38,7 @@ Python está destinado a ser un lenguaje de fácil lectura. Su formato es visual
 Diseñado para ser leído con facilidad, una de sus características es el uso de palabras donde otros lenguajes utilizarían símbolos. Por ejemplo, los operadores lógicos !, || y && en Python se escriben not, or y and, respectivamente. Curiosamente el lenguaje Pascal es junto con COBOL uno de los lenguajes con muy clara sintaxis y ambos son de la década del 70. La idea del código claro y legible no es algo nuevo. 
 
 **Ejemplo:**
+
 def factorial(x):
     assert x >= 0 and x % 1 == 0, "x debe ser un entero mayor o igual a 0."
     if x == 0:
