@@ -1,0 +1,1 @@
+Esta investigación tiene como objetivo exponer los distintos apartados que posee el lenguaje de programación Python, sus usos, ventajas y una guía de instalación para introducirse en este lenguaje que es muy utilizado por muchos desarrolladores y empresas
